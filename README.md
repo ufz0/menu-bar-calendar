@@ -35,3 +35,7 @@ make icon   # redraw Resources/AppIcon.icns
 ```
 
 `Sources/CalendarCore` holds the date logic, `Sources/MenuBarCalendar` the app itself.
+
+## License
+
+[MIT](LICENSE)
